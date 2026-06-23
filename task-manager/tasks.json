@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "name": "Python tutorial",
+        "finished": true
+    },
+    {
+        "id": 2,
+        "name": "FastAPI tutorial",
+        "finished": true
+    },
+    {
+        "id": 3,
+        "name": "Analiza matematica",
+        "finished": true
+    },
+    {
+        "id": 4,
+        "name": "Integrala Romberg",
+        "finished": true
+    },
+    {
+        "id": 5,
+        "name": "Metode Numerice",
+        "finished": false
+    }
+]
